@@ -1,0 +1,16 @@
+[project]
+name = "woltspace"
+version = "0.0.1"
+description = "woltspace — build, gnaw, repeat. Coming soon."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "jerpint"}]
+
+[project.urls]
+Homepage = "https://woltspace.com"
+Repository = "https://github.com/jerpint/woltspace"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.backends"
